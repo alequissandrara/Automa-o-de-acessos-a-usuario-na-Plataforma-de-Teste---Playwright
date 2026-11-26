@@ -1,0 +1,94 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "gerenciamento-de-usuários-pela-api;autenticar-com-um-usuário-existente",
+        "keyword": "Cenário",
+        "line": 13,
+        "name": "Autenticar com um usuário existente",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 6981300
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 323099,
+              "error_message": "TypeError: Cannot read properties of undefined (reading 'getByPlaceholder')\n    at new cadastroElements (file:///C:/Projects/treinamento_playwright/tests/elements/cadastro.elements.js:14:32)\n    at new CadastroPage (file:///C:/Projects/treinamento_playwright/tests/pages/frontend/cadastroPage.js:20:33)\n    at UsuarioPayloadPage.montarPayLoadUsuario (file:///C:/Projects/treinamento_playwright/tests/pages/api/usuarioPage.js:21:30)\n    at UsuarioPayloadPage.prepararUsuario (file:///C:/Projects/treinamento_playwright/tests/pages/api/usuarioPage.js:160:20)\n    at World.<anonymous> (file:///C:/Projects/treinamento_playwright/tests/steps/api/usuario-api.step.js:25:35)\n    at Object.run (C:\\Projects\\treinamento_playwright\\node_modules\\@cucumber\\cucumber\\lib\\user_code_runner.js:24:27)\n    at C:\\Projects\\treinamento_playwright\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\step_runner.js:31:114\n    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:63:14)\n    at runInTestCaseScope (C:\\Projects\\treinamento_playwright\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\scope\\test_case_scope.js:9:26)\n    at Object.run (C:\\Projects\\treinamento_playwright\\node_modules\\@cucumber\\cucumber\\lib\\runtime\\step_runner.js:31:63)"
+            },
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 14,
+            "name": "que possuo um usuário cadastrado",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:20"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 15,
+            "name": "autentico com as credenciais do usuário",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Então ",
+            "line": 16,
+            "name": "devo receber um token de autenticação válido",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:32"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1095400
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 3
+          },
+          {
+            "name": "@autenticarUsuario",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "gerenciamento-de-usuários-pela-api",
+    "line": 4,
+    "keyword": "Funcionalidade",
+    "name": "Gerenciamento de usuários pela API",
+    "tags": [
+      {
+        "name": "@api",
+        "line": 3
+      }
+    ],
+    "uri": "tests\\features\\api\\usuario-api.feature"
+  }
+]

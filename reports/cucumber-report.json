@@ -1,0 +1,331 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "gerenciamento-de-usuários-pela-api;criar-um-novo-usuário-com-sucesso",
+        "keyword": "Cenário",
+        "line": 7,
+        "name": "Criar um novo usuário com sucesso",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 16628099
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7189300
+            },
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 8,
+            "name": "que possuo os dados dinâmicos de um novo usuário",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4498227200
+            },
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 9,
+            "name": "envio uma requisição para criar o usuário",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:12"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2900599
+            },
+            "arguments": [],
+            "keyword": "Então ",
+            "line": 10,
+            "name": "o usuário deve ser criado com sucesso",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:16"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3597300
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 3
+          },
+          {
+            "name": "@criarUsuario",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gerenciamento-de-usuários-pela-api;autenticar-com-um-usuário-existente",
+        "keyword": "Cenário",
+        "line": 13,
+        "name": "Autenticar com um usuário existente",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2744600
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1112898199
+            },
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 14,
+            "name": "que possuo um usuário cadastrado",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:20"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 298895199
+            },
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 15,
+            "name": "autentico com as credenciais do usuário",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:28"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1675400
+            },
+            "arguments": [],
+            "keyword": "Então ",
+            "line": 16,
+            "name": "devo receber um token de autenticação válido",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:32"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1659799
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 3
+          },
+          {
+            "name": "@autenticarUsuario",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gerenciamento-de-usuários-pela-api;listar-todos-os-usuários-autenticados",
+        "keyword": "Cenário",
+        "line": 19,
+        "name": "Listar todos os usuários autenticados",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 880700
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1332044200
+            },
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 20,
+            "name": "que possuo um usuário preparado",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:36"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 264162199
+            },
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 21,
+            "name": "consulto todos os usuários autenticados",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:44"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3586499
+            },
+            "arguments": [],
+            "keyword": "Então ",
+            "line": 22,
+            "name": "a listagem de usuários deve ser retornada com sucesso",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:48"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1464299
+            },
+            "arguments": [],
+            "keyword": "E ",
+            "line": 23,
+            "name": "o usuário criado deve estar presente na listagem",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:52"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2307300
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 3
+          },
+          {
+            "name": "@listarUsuarios",
+            "line": 18
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "gerenciamento-de-usuários-pela-api;consultar-um-usuário-pelo-id",
+        "keyword": "Cenário",
+        "line": 26,
+        "name": "Consultar um usuário pelo ID",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3004899
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 749900699
+            },
+            "arguments": [],
+            "keyword": "Dado ",
+            "line": 27,
+            "name": "que possuo um usuário preparado",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:36"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 231257699
+            },
+            "arguments": [],
+            "keyword": "Quando ",
+            "line": 28,
+            "name": "consulto o usuário pelo ID",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:56"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1774600
+            },
+            "arguments": [],
+            "keyword": "Então ",
+            "line": 29,
+            "name": "os dados do usuário devem ser retornados corretamente",
+            "match": {
+              "location": "tests\\steps\\api\\usuario-api.step.js:60"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1986400
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 3
+          },
+          {
+            "name": "@buscarUsuario",
+            "line": 25
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "gerenciamento-de-usuários-pela-api",
+    "line": 4,
+    "keyword": "Funcionalidade",
+    "name": "Gerenciamento de usuários pela API",
+    "tags": [
+      {
+        "name": "@api",
+        "line": 3
+      }
+    ],
+    "uri": "tests\\features\\api\\usuario-api.feature"
+  }
+]
